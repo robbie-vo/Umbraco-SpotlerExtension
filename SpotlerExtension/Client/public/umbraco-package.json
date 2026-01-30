@@ -1,0 +1,14 @@
+{
+  "id": "SpotlerExtension",
+  "name": "SpotlerExtension",
+  "version": "0.0.0",
+  "allowTelemetry": true,
+  "extensions": [
+    {
+      "name": "Spotler Extension Bundle",
+      "alias": "SpotlerExtension.Bundle",
+      "type": "bundle",
+      "js": "/App_Plugins/SpotlerExtension/spotler-extension.js"
+    }
+  ]
+}
